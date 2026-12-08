@@ -1,80 +1,51 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/-EXPERT%20EN%20INGÉNIERIE%20DU%20WEB-FF6600?style=for-the-badge" alt="banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=FF6600&center=true&vCenter=true&width=600&height=70&lines=Salut%2C+moi+c%27est+Giovanni+%F0%9F%91%8B;Web+%C2%B7+Mobile+%C2%B7+Desktop" alt="Salut, moi c'est Giovanni">
 
-# Salut moi c'est Giovanni 👋
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF6600?style=for-the-badge)](https://linkedin.com/in/giovanni-losat-a72a33328)
+[![Email](https://img.shields.io/badge/Email-FF6600?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giolstpro@gmail.com)
 
-**Mastère Expert en Ingénierie du Web · ESGI**  
-**Alternant chez ArcelorMittal — Digitalisation des processus**
+<br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF6600?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/giovanni-losat-a72a33328)
-[![Email](https://img.shields.io/badge/Email-FF6600?style=flat-square&logo=gmail&logoColor=white)](mailto:giolstpro@gmail.com)
-
-</div>
-
----
-
-<h3 align="center">🛠️ Stack Technique</h3>
-
-<table align="center">
+<table>
 <tr>
-<td align="center" width="25%">
-
-**Langages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)<br>
-![Python](https://img.shields.io/badge/Python-3776AB.svg?style=flat-square&logo=python&logoColor=white)<br>
-![Java](https://img.shields.io/badge/Java-ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)<br>
-![C](https://img.shields.io/badge/C-A8B9CC.svg?style=flat-square&logo=c&logoColor=white)
-
+<td align="center" width="400">
+<h4>💻 Langages</h4>
+<img src="https://skillicons.dev/icons?i=js,python,java,c" alt="JavaScript, Python, Java, C">
+<br><br>
 </td>
-<td align="center" width="25%">
-
-**Frameworks**
-
-![React](https://img.shields.io/badge/React-20232A.svg?style=flat-square&logo=react&logoColor=61DAFB)<br>
-![Angular](https://img.shields.io/badge/Angular-DD0031.svg?style=flat-square&logo=angular&logoColor=white)<br>
-![Next.js](https://img.shields.io/badge/Next.js-000000.svg?style=flat-square&logo=nextdotjs&logoColor=white)<br>
-![Node.js](https://img.shields.io/badge/Node.js-339933.svg?style=flat-square&logo=nodedotjs&logoColor=white)<br>
-![Prisma](https://img.shields.io/badge/Prisma-2D3748.svg?style=flat-square&logo=prisma&logoColor=white)<br>
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3.svg?style=flat-square&logo=bootstrap&logoColor=white)<br>
-![Flutter](https://img.shields.io/badge/Flutter-02569B.svg?style=flat-square&logo=flutter&logoColor=white)<br>
-![Qt](https://img.shields.io/badge/Qt-41CD52.svg?style=flat-square&logo=qt&logoColor=white)
-
+<td align="center" width="400">
+<h4>🗄️ Données</h4>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,prisma" alt="PostgreSQL, MySQL, SQLite, Prisma">
+<br><br>
 </td>
-<td align="center" width="25%">
-
-**Bases de données**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192.svg?style=flat-square&logo=postgresql&logoColor=white)<br>
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)<br>
-![SQLite](https://img.shields.io/badge/SQLite-003B57.svg?style=flat-square&logo=sqlite&logoColor=white)
-
+</tr>
+<tr>
+<td align="center">
+<h4>🚀 Frameworks</h4>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<br>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<br>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+<br>
+<img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt">
+<br><br>
 </td>
-<td align="center" width="25%">
-
-**Outils**
-
-![Git](https://img.shields.io/badge/Git-F05033.svg?style=flat-square&logo=git&logoColor=white)<br>
-![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=flat-square&logo=github&logoColor=white)<br>
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26.svg?style=flat-square&logo=gitlab&logoColor=white)<br>
-![Docker](https://img.shields.io/badge/Docker-0db7ed.svg?style=flat-square&logo=docker&logoColor=white)<br>
-![Figma](https://img.shields.io/badge/Figma-F24E1E.svg?style=flat-square&logo=figma&logoColor=white)<br>
-![WordPress](https://img.shields.io/badge/WordPress-117AC9.svg?style=flat-square&logo=wordpress&logoColor=white)
-
+<td align="center">
+<h4>🛠️ Outils</h4>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,figma,wordpress&perline=3" alt="Git, GitHub, GitLab, Docker, Figma, WordPress">
+<br><br>
 </td>
 </tr>
 </table>
 
----
+<br>
 
-<h3 align="center">📊 Statistiques GitHub</h3>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=giolscode&show_icons=true&theme=transparent&hide_border=true&icon_color=FF6600&title_color=FF6600&text_color=FFFFFF" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=giolscode&layout=compact&theme=transparent&hide_border=true&title_color=FF6600&text_color=FFFFFF" alt="Top Langs" width="48%" />
-
-</div>
+<img src="https://github-stats-extended.vercel.app/api?username=giolscode&show_icons=true&bg_color=0D1117&title_color=FF6600&icon_color=FF6600&text_color=C9D1D9&border_color=30363D&locale=fr&hide_title=true" alt="Statistiques GitHub" height="165">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=giolscode&layout=compact&bg_color=0D1117&title_color=FF6600&text_color=C9D1D9&border_color=30363D&locale=fr" alt="Langages les plus utilisés" height="165">
 
 </div>
